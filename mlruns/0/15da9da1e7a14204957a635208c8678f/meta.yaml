@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/KWON%20SAE%20HOON/Desktop/%EA%B3%B5%EB%AA%A8%EC%A0%84/mlruns/0/15da9da1e7a14204957a635208c8678f/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 15da9da1e7a14204957a635208c8678f
+run_name: ./results
+run_uuid: 15da9da1e7a14204957a635208c8678f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1698670633226
+status: 1
+tags: []
+user_id: KWON SAE HOON
